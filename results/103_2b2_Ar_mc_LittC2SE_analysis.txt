@@ -1,0 +1,7 @@
+Sampling Rate: 44100
+Duration (s): 20.0
+RMS Energy: 0.24588240683078766
+Zero Crossing Rate: 0.0006359275246662797
+Spectral Centroid: 303.5401476164537
+Spectral Bandwidth: 1731.7510373657185
+Spectral Rolloff: 79.72159183654962
